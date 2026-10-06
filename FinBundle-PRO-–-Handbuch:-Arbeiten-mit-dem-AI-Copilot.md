@@ -77,3 +77,34 @@ Der System-Prompt übergibt der KI eine vollständige Referenz der `FinSPA_API`,
 **Formatierung & PDF-Export**[cite: 20]
 *   `formatCurrency(...)`: Formatiert Zahlenwerte korrekt als Währung im passenden Sprachformat[cite: 20].
 *   `exportPdfReport(config)`: Übergibt strukturierte Vektor-KPIs, Parameter-Gruppen, Charts und Tabellen an das lokale `PdfToolkit`, um scharfe PDF-Reports zu generieren anstatt unscharfe HTML-Screenshots anzufertigen[cite: 20].
+
+### Externe Code-Prüfung & Fehlerbehebung (Web-KIs)
+
+Manchmal liefern kleinere, lokal ausgeführte KI-Modelle (wie Ollama) fehlerhaften Code oder Sie möchten eine hochkomplexe Anpassung vornehmen. In solchen Fällen kann eine leistungsstarke, webbasierte KI (wie z. B. das Web-Interface von ChatGPT-4o oder Claude 3.5 Sonnet) deutlich bessere und schnellere Resultate bei der Fehlerbehebung liefern. 
+
+Sie können das fehlerhafte Widget einfach im System zwischenspeichern, den Code extern reparieren lassen und den korrigierten Code anschließend wieder einfügen.
+
+**Der empfohlene Workflow:**
+1. **Als Plugin speichern:** Auch wenn das generierte Widget im Copiloten Fehler wirft oder noch nicht perfekt ist, klicken Sie zunächst auf **Als Plugin speichern**, um es im System zu sichern[cite: 14].
+2. **Code kopieren:** Klicken Sie im Chat (oder später im Plugin) auf **Code anzeigen** und kopieren Sie den gesamten fehlerhaften HTML-Code in Ihre Zwischenablage[cite: 14].
+3. **Web-KI befragen:** Öffnen Sie die Web-KI Ihrer Wahl in einem neuen Browser-Tab. Kopieren Sie den untenstehenden **Korrektur-Prompt**, ergänzen Sie Ihre spezifische Fehlerbeschreibung und fügen Sie ganz unten den fehlerhaften FinBundle-Code ein.
+4. **Code ersetzen:** Kopieren Sie den von der Web-KI reparierten Code. Gehen Sie in FinBundle PRO auf `Datei ➔ Plugins ➔ Plugins verwalten...` und klicken Sie bei Ihrem zuvor gespeicherten Plugin auf das *Bearbeiten-Symbol* (Stift)[cite: 7]. 
+5. Ersetzen Sie den alten Code im Textfeld vollständig durch den neuen Code und klicken Sie auf **Speichern**[cite: 7]. Ihr Widget ist nun repariert und voll einsatzbereit.
+
+**Der Korrektur-Prompt (für Copy & Paste in die Web-KI):**
+```text
+Ich nutze die Finanzsoftware "FinBundle PRO". Hier ist ein generierter HTML/JS-Code für ein interaktives Widget. 
+Das Widget nutzt die lokale JavaScript-Schnittstelle `window.FinSPA_API`, um Finanzdaten abzurufen und darzustellen. Tailwind CSS, ECharts und Chart.js sind in der Sandbox bereits vorinstalliert.
+
+Ich habe folgendes Problem mit dem Code:
+[HIER FEHLER ODER GEWÜNSCHTE ÄNDERUNG BESCHREIBEN, z. B. "Der Chart wird nicht gerendert" oder "Bitte füge unten eine Tabelle mit den Summen hinzu"]
+
+Bitte analysiere und korrigiere den Code unter Beachtung folgender Regeln:
+1. Liefere als Ergebnis zwingend ein einziges, vollständiges und in sich geschlossenes HTML-Dokument (inklusive `<!DOCTYPE html><html>...`).
+2. Verändere nicht die Aufrufe der `FinSPA_API` und erfinde keine neuen API-Funktionen, da diese fest vorgegeben sind.
+3. Füge keine neuen `<script src="...">` Tags für externe Bibliotheken hinzu.
+4. Antworte nach Möglichkeit nur mit dem reinen Code, damit ich diesen per Copy & Paste direkt in meine lokale FinBundle-Umgebung zurückschreiben kann.
+
+Hier ist der aktuelle Code:
+[HIER DEN KOPIERTEN CODE AUS FINBUNDLE EINFÜGEN]
+
