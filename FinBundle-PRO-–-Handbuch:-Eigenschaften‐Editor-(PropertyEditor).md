@@ -68,7 +68,7 @@ Sobald Sie das Steuer-Total definiert haben, ändert FinBundle PRO die interne B
 2.  **Rückforderbare Steuern (Steuer-Schattenkonto):** Die abgezogenen 30 CHF verschwinden jedoch nicht. Die Applikation transferiert diesen Betrag im Hintergrund auf ein virtuelles "Steuer-Schattenkonto" (Kategorie: *Rückforderbare Steuern*). 
 3.  **Jahresende (DA-1 Formular):** Per 31. Dezember generiert die Reporting-Suite aus diesem Schattenkonto eine exakte Aufstellung aller einbehaltenen US-Quellensteuern (DA-1) und Schweizer Verrechnungssteuern. Diese Liste können Sie 1:1 für Ihre Steuererklärung nutzen, um die Beträge zurückzufordern.
 
-![Steuer Split Logik](mockup-tax-split-logic.svg)
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/789c8e430b8bfa0a5b69cdc3a5f3c986d960fb2f/wiki-images/mockup-tax-split-logic.svg)
 
 ---
 
