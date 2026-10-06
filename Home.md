@@ -1,4 +1,4 @@
-FinBundle PRO - Version 1.0.0 - RC3.1 - ist eine autarke, offline-first Enterprise Wealth Architecture zur Verwaltung komplexer Vermögensstrukturen. Die Applikation ist als Single-Page-Application (SPA) konzipiert und nutzt einen modernen Tech-Stack aus React, Electron, Tailwind CSS und Apache ECharts, der vollständig unter der CC0 1.0 Lizenz veröffentlicht wird.
+FinBundle PRO - Version 1.0.0 - RC3.1 - ist eine autarke, offline-first Enterprise Wealth Architecture zur Verwaltung komplexer Vermögensstrukturen. Die Applikation ist als Single-Page-Application (SPA) konzipiert und nutzt einen modernen Tech-Stack aus React, Electron, Tailwind CSS und Apache ECharts, der vollständig unter der MIT Lizenz veröffentlicht wird.
 
 ### Core Architecture (Zero-Cloud)
 
