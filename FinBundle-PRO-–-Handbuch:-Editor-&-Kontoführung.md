@@ -9,14 +9,14 @@ Das System analysiert automatisch die im Eigenschaftseditor zugewiesene Anlagekl
 * **Stichtags-Saldo setzen:** Bei schwer nachverfolgbaren Historien (z. B. uralten Sparkonten) können Sie einen fixen Saldo an einem bestimmten Datum eintragen (`+ Stichtags-Saldo setzen`)[cite: 7, 8]. 
   * **Wichtig:** Ein Stichtags-Saldo ist eine absolute Überschreibung[cite: 8]. Alle regulären Ein- und Auszahlungen vor diesem Datum werden für den aktuellen Kontostand ignoriert, da der Saldo als neue, harte Baseline dient[cite: 8].
 
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-journal.svg)
+
+
 #### Bearbeitung & Manipulation
 * **Detail-Bearbeitung:** Ein Klick auf eine bestehende Zeile im Journal öffnet den Eintrag zur rechten Seite im PropertyEditor zur tiefgreifenden Anpassung von Datum, Betrag oder Typ[cite: 7, 10].
 * **Inline-Bearbeitung (Kommentare & Tags):** Klicken Sie in der Listenansicht direkt auf den grauen Kommentar-Text (oder auf "Notiz hinzufügen..."), um diesen schnell anzupassen, ohne ein separates Menü öffnen zu müssen[cite: 7]. Tags (wie `#Steuererklärung2026`) werden in der Tabelle visuell hervorgehoben und erleichtern die spätere Filterung[cite: 7, 8].
 * **Drag & Drop Sortierung:** Haben mehrere Buchungen exakt das gleiche Datum (z. B. ein Aktienkauf und am selben Tag eine Dividendenausschüttung), können Sie die Ausführungsreihenfolge (Custom Order) ändern[cite: 7]. Fahren Sie mit der Maus über den linken Rand der Zeile und verschieben Sie den Eintrag per Drag & Drop[cite: 7].
 * **Massenbearbeitung (Bulk Action):** Markieren Sie mehrere Buchungen über die Checkboxen am linken Rand[cite: 7]. Es erscheint ein Button `Einträge bearbeiten`[cite: 7]. Hierüber können Sie für alle markierten Einträge gleichzeitig das Datum ändern, eine neue Kategorie zuweisen, Tags überschreiben oder alle gesammelt löschen[cite: 7, 8]. Dies ist extrem hilfreich, wenn Sie versehentlich 20 CSV-Zeilen falsch importiert haben.
-
-![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-journal.svg)
-
 
 ![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-bulk-action.svg)
 
