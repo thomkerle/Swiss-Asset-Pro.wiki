@@ -1,4 +1,4 @@
-FinBundle PRO ist eine autarke, offline-first Enterprise Wealth Architecture zur Verwaltung komplexer Vermögensstrukturen. Die Applikation ist als Single-Page-Application (SPA) konzipiert und nutzt einen modernen Tech-Stack aus React, Electron, Tailwind CSS und Apache ECharts, der vollständig unter der CC0 1.0 Lizenz veröffentlicht wird.
+FinBundle PRO - Version 1.0.0 - RC3.1 - ist eine autarke, offline-first Enterprise Wealth Architecture zur Verwaltung komplexer Vermögensstrukturen. Die Applikation ist als Single-Page-Application (SPA) konzipiert und nutzt einen modernen Tech-Stack aus React, Electron, Tailwind CSS und Apache ECharts, der vollständig unter der CC0 1.0 Lizenz veröffentlicht wird.
 
 ### Core Architecture (Zero-Cloud)
 
@@ -20,3 +20,6 @@ Die technische Geschäftslogik ist in spezialisierte Engines gekapselt, die unab
 *   **ApiSyncEngine:** Koordiniert den Abruf historischer und Intraday-Börsenkurse (EODHD, Alpha Vantage) sowie Devisenkurse (Frankfurter API) mit aggressiven lokalen Caching-Strategien.
 *   **Reporting Suite:** 15 dedizierte Standardberichte, darunter die Wasserfall-Brückenrechnung und die Performance-Isolierung für Schweizer Vorsorgegelder (Säule 3a, PK).
 *   **PdfToolkit:** Generiert clientseitig native, hochauflösende Vektor-PDFs inklusive Paginierung und Chart-Injektion ohne externe Render-Server.
+
+### Key Shortcuts
+!sind in vorherigen Versionen noch nicht implementiert!
