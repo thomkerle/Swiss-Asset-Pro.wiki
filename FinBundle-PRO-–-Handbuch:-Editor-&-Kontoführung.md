@@ -15,6 +15,11 @@ Das System analysiert automatisch die im Eigenschaftseditor zugewiesene Anlagekl
 * **Drag & Drop Sortierung:** Haben mehrere Buchungen exakt das gleiche Datum (z. B. ein Aktienkauf und am selben Tag eine Dividendenausschüttung), können Sie die Ausführungsreihenfolge (Custom Order) ändern[cite: 7]. Fahren Sie mit der Maus über den linken Rand der Zeile und verschieben Sie den Eintrag per Drag & Drop[cite: 7].
 * **Massenbearbeitung (Bulk Action):** Markieren Sie mehrere Buchungen über die Checkboxen am linken Rand[cite: 7]. Es erscheint ein Button `Einträge bearbeiten`[cite: 7]. Hierüber können Sie für alle markierten Einträge gleichzeitig das Datum ändern, eine neue Kategorie zuweisen, Tags überschreiben oder alle gesammelt löschen[cite: 7, 8]. Dies ist extrem hilfreich, wenn Sie versehentlich 20 CSV-Zeilen falsch importiert haben.
 
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-journal.svg)
+
+
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-bulk-action.svg)
+
 #### Löschen
 * Fahren Sie mit der Maus über eine Zeile und klicken Sie ganz rechts auf das **Papierkorb-Symbol**, um den Eintrag dauerhaft zu entfernen[cite: 7].
 * *Hinweis:* Vom System berechnete "Auto-Anpassungs"-Buchungen (Kursdifferenzen) sind mit einem Schloss-Symbol gekennzeichnet und können nicht manuell gelöscht werden[cite: 7]. Sie passen sich automatisch an oder verschwinden, wenn Sie die echten Kauf-/Verkaufsbuchungen ändern[cite: 7].
@@ -30,6 +35,8 @@ FinBundle PRO ist mandantenfähig für Multi-Währungs-Portfolios konzipiert. Je
 *   **Frankfurter API:** Im Hintergrund greift FinBundle PRO hierfür auf die offene und datenschutzfreundliche [Frankfurter API](https://www.frankfurter.app/) (Referenzkurse der Europäischen Zentralbank) zurück[cite: 1, 8].
 *   **Manuelle Kursüberschreibung:** Das System schlägt den API-Kurs (z. B. `1 USD = 0.89 CHF`) im Buchungsformular vor[cite: 8]. Sie können (und sollten) diesen Wert jedoch bei jeder Buchung manuell überschreiben, falls Ihre Bank einen abweichenden Kurs inkl. Fremdwährungsspesen (Spread) abgerechnet hat, um centgenaue Abstimmungen zu gewährleisten[cite: 8].
 
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-fx-sync.svg)
+
 ---
 
 ### 3. Dividenden und das "Passive Einkommen"
@@ -39,6 +46,9 @@ Eine der häufigsten Fehlerquellen bei der Erfassung von Erträgen ist die Wahl 
 *   **Der falsche Weg (Girokonto):** Buchen Sie einen Ertrag einfach als "Einzahlung" (mit Text "Dividende") auf Ihrem regulären Girokonto, erhöht dies zwar Ihren Kontostand, wird aber von der Engine **nicht** als originäres "Passives Einkommen" für die Dividenden-Reports herangezogen[cite: 1, 2]. Das Girokonto hat keinen logischen Bezug zur ausschüttenden Aktie[cite: 1].
 *   **Der korrekte Weg (Wertpapier):** Dividenden müssen **immer** direkt im jeweiligen Asset (z. B. der Apple-Aktie) als Typ `Dividende` gebucht werden[cite: 1, 8]. Nur durch diesen Schritt wird der Ertrag der Aktie zugerechnet, was die Total Return Kurve (Performance-Spikes) im Chart nach oben korrigiert und den Kursabschlag kompensiert[cite: 1].
 *   **Die Automatik-Gegenbuchung:** Um den Geldfluss von der Aktie auf Ihr Bankkonto logisch abzubilden, bietet FinBundle PRO beim Erfassen der Dividende das Feld `Zielkonto für Gegenbuchung` an[cite: 8]. Wählen Sie hier Ihr Giro- oder Verrechnungskonto aus[cite: 8]. Das System verbucht die Dividenden-Performance auf der Aktie und transferiert den Geldbetrag im gleichen Arbeitsschritt unsichtbar und automatisiert als "Dividenden Eingang" auf Ihr Bankkonto[cite: 8].
+
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/6c476c1087084e25957d0d6cbb3aa8520c0832c9/wiki-images/mockup-dividend-transfer.svg)
+
 
 ---
 
