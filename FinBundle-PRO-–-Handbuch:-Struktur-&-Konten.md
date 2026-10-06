@@ -27,9 +27,10 @@ Nach der Erstellung ist das neue Asset im Strukturbaum markiert und die rechte S
 3. Optional: Handelt es sich um einen 3a-Fonds, der an an einer Börse gehandelt wird, können Sie im Feld **Ticker (API)** das entsprechende Symbol eintragen, um die Wertanpassungen später über den LiveEditor via EODHD zu synchronisieren[cite: 6, 10].
 4. Alle Anpassungen im PropertyEditor werden durch die **Auto-Save** Funktion verzugsfrei in den Tresor geschrieben[cite: 1, 10].
 
-![Property Editor](mockup-property-editor.svg)
+
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/e52e717271e13e2094670d050bfa08fb1624bb3d/wiki-images/mockup-tree-setup.svg)
 
 #### 1.4 Das finale Resultat
 Der Strukturbaum aggregiert nun automatisch alle Ebenen. Wenn Sie weitere Banken und Assets (z.B. Ihr UBS Girokonto oder ein Aktien-Depot) hinzufügen, verdichtet FinBundle PRO die Werte in Echtzeit nach oben, während das neu erstellte 3a-Konto sauber in seiner Kategorie liegt.
 
-![alt](https://raw.githubusercontent.com/thomkerle/Swiss-Asset-Pro/wiki-images/mockup-tree-final.svg)
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/d3a1c57333eccc883e9d7771fea269fb6bca710e/wiki-images/mockup-tree-final.svg)
