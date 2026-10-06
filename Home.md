@@ -19,4 +19,4 @@ Die technische Geschäftslogik ist in spezialisierte Engines gekapselt, die unab
 *   **Total Return Spikes:** Eine mathematische Rendering-Logik, die ausgeschüttete Dividenden nahtlos in die visuellen Performance-Graphen reintegriert.
 *   **ApiSyncEngine:** Koordiniert den Abruf historischer und Intraday-Börsenkurse (EODHD, Alpha Vantage) sowie Devisenkurse (Frankfurter API) mit aggressiven lokalen Caching-Strategien.
 *   **Reporting Suite:** 15 dedizierte Standardberichte, darunter die Wasserfall-Brückenrechnung und die Performance-Isolierung für Schweizer Vorsorgegelder (Säule 3a, PK).
-*   **PdfToolkit:**
+*   **PdfToolkit:** Generiert clientseitig native, hochauflösende Vektor-PDFs inklusive Paginierung und Chart-Injektion ohne externe Render-Server.
