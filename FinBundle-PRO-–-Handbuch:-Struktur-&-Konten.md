@@ -34,3 +34,33 @@ Nach der Erstellung ist das neue Asset im Strukturbaum markiert und die rechte S
 Der Strukturbaum aggregiert nun automatisch alle Ebenen. Wenn Sie weitere Banken und Assets (z.B. Ihr UBS Girokonto oder ein Aktien-Depot) hinzufügen, verdichtet FinBundle PRO die Werte in Echtzeit nach oben, während das neu erstellte 3a-Konto sauber in seiner Kategorie liegt.
 
 ![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/d3a1c57333eccc883e9d7771fea269fb6bca710e/wiki-images/mockup-tree-final.svg)
+
+### ⚠️ Troubleshooting: Die 3a Asset-Klassen im Vergleich
+
+Häufige Zuordnungsfehler führen zu unerwartetem Verhalten bei der Performance-Berechnung oder in den Buchungsmasken. Hier sind die Unterschiede und typischen Fehlerbilder:
+
+| Merkmal / Verhalten | 3a Sparkonto (`pension_3a_cash`)[cite: 3, 10] | 3a Wertschriftenfonds (`pension_3a_fund`)[cite: 3, 10] | 3a Verwaltetes Depot (`pension_3a_managed`)[cite: 3, 10] |
+| :--- | :--- | :--- | :--- |
+| **Typischer Anwendungsfall** | Traditionelles Bank-3a-Zinskonto (z. B. WIR, Raiffeisen)[cite: 1, 3] | Selbstdokumentierte ETFs/Fonds mit Stückzahl (z. B. Swisscanto)[cite: 1, 10] | Robo-Advisor mit täglicher Gesamtwertbewertung (z. B. VIAC, finpension, frankly)[cite: 1, 3] |
+| **Primäre Buchungslogik** | Einzahlung / Auszahlung / Zinszahlung[cite: 3, 8] | Kauf / Verkauf (mit Stücken & Kursen)[cite: 8, 10] | Einzahlung / Auszahlung / Wertanpassung[cite: 8, 10] |
+| **Ertragsermittlung** | Summe der Zinsbuchungen[cite: 3] | Realisierte & unrealisierte Kursgewinne + Dividenden[cite: 1, 3] | Gesamtwert abzüglich investiertem Kapital (Delta)[cite: 3, 10] |
+| **Buchungsjournal Tabs** | Ein einheitliches Transaktionsjournal[cite: 7] | Getrennt in *Transaktionen* und *Marktdaten*[cite: 7] | Ein einheitliches Transaktionsjournal[cite: 7] |
+
+#### Typische Fehlerbilder & Lösungen
+
+1. **"Im Buchungsdialog fehlen die Felder für Stücke und Kurse!"**
+   * **Ursache:** Das Asset wurde als `pension_3a_cash` oder `pension_3a_managed` deklariert[cite: 8, 10].
+   * **Lösung:** Stellen Sie die Anlageklasse im PropertyEditor auf `pension_3a_fund` um, falls Sie Anteile und Einzelkurse führen möchten[cite: 8, 10].
+
+2. **"Mein VIAC- oder finpension-Konto schwankt, aber ich will keine 20 Einzeltransaktionen pro Monat abtippen."**
+   * **Ursache:** Fälschliche Verwendung von `pension_3a_fund` zwingt zur exakten Stückzahlführung[cite: 8, 10].
+   * **Lösung:** Nutzen Sie `pension_3a_managed`[cite: 3, 10]. Sie buchen Ihre regulären monatlichen Einzahlungen ein und erfassen zum Monatsende lediglich eine *Wertanpassung* mit dem Gesamtsaldo laut App-Auszug[cite: 8, 10]. Der Report weist Kursgewinne und Performance automatisch korrekt aus[cite: 3].
+
+3. **"Kursgewinne tauchen fälschlicherweise als Zinsertrag auf."**
+   * **Ursache:** Ein Wertschriftenkonto wurde als `pension_3a_cash` klassifiziert[cite: 3, 10]. Bei Cash-Konten werden positive Wertanpassungen als Zinseszins interpretiert[cite: 3].
+   * **Lösung:** Ändern Sie die Asset-Klasse auf `pension_3a_fund` oder `pension_3a_managed`[cite: 3, 10].
+
+4. **"Neugeld wird im Vorsorge-Report nicht als YTD-Einzahlung gezählt."**
+   * **Ursache:** Die Einzahlung wurde versehentlich als *Wertanpassung* verbucht oder der Buchungskommentar enthält Ausdrücke wie `#umbuchung` oder `übertrag`[cite: 3].
+   * **Lösung:** Verwenden Sie den Buchungstyp *Einzahlung* oder kennzeichnen Sie Direktkäufe im Kommentar mit `#neugeld`[cite: 3].
+
