@@ -24,6 +24,8 @@ Das Feld **Ticker (API)** verknüpft Ihr lokales Asset mit den globalen Marktdat
 
 Für Einkommensinvestoren bietet der PropertyEditor eine dedizierte blaue Steuerungskarte namens **DIVIDENDEN PROGNOSE**[cite: 3]. Die hier getätigten Eingaben dienen *ausschließlich* der Simulation für den zukunftsgerichteten Report "Dividenden-Kalender"[cite: 3].
 
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/23ec3d7b016d4c9eaa84b59e1d552c2db1a1fab8/wiki-images/mockup-property-editor-dividends.svg)
+
 #### Felder der Dividenden Prognose
 1.  **Erwartete Rendite / Erw. Rendite (%):** Hier tragen Sie die erwartete, zukünftige jährliche Brutto-Dividendenrendite ein (z. B. `12.7`)[cite: 3].
 2.  **Steuer-Total (%):** Hier definieren Sie den prozentualen Steuerabzug (Quellen- und/oder Verrechnungssteuer), der vor der Konto-Gutschrift einbehalten wird (z. B. `30` für US-Aktien ohne W-8BEN, `15` mit W-8BEN oder `35` für Schweizer Titel)[cite: 3].
