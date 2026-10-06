@@ -58,7 +58,7 @@ In der Sektion *Dividenden Prognose* des PropertyEditors finden Sie das Feld **S
 *   **US-Aktien (mit W-8BEN):** Wenn Sie das Formular W-8BEN bei Ihrem Broker hinterlegt haben, reduziert sich der Satz. Tragen Sie hier `15` ein.
 *   **Schweizer Aktien:** Tragen Sie hier `35` ein (35% eidgenössische Verrechnungssteuer).
 
-![Dividenden Prognose Setup](mockup-dividend-tax-setup.svg)
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/789c8e430b8bfa0a5b69cdc3a5f3c986d960fb2f/wiki-images/mockup-dividend-tax-setup.svg)
 
 #### Die Auswirkungen auf Reports und Buchhaltung
 
