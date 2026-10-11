@@ -85,8 +85,6 @@ Durch Klick auf das Aktivitäts-Symbol öffnet sich der seitliche Drawer:
 
 ![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-quickagentbar-feature.svg)
 
-!
-
 ---
 
 ## 4. Voraussetzungen & Ersteinrichtung
