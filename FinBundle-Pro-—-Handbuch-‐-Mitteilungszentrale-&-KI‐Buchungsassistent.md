@@ -82,7 +82,7 @@ Die Leiste befindet sich am oberen Bildschirmrand und bietet schnellen Zugriff a
 
 Durch Klick auf das Aktivitäts-Symbol öffnet sich der seitliche Drawer:
 
-![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-messasgecentral-feature.svg)
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-messagesgecentral-feature.svg)
 
 ---
 
