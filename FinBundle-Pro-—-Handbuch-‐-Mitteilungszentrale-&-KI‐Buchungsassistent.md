@@ -76,13 +76,16 @@ Dieses Benutzerhandbuch beschreibt die Einrichtung, Funktionsweise und tägliche
 
 Die Leiste befindet sich am oberen Bildschirmrand und bietet schnellen Zugriff auf Diktat, Buchungseingabe und den Status der Mitteilungszentrale:
 
-![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-quickagentbar-feature.svg)
+[alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-messagecentral-feature.svg)
+
 
 ### Mitteilungszentrale (Slide-Over Drawer)
 
 Durch Klick auf das Aktivitäts-Symbol öffnet sich der seitliche Drawer:
 
-![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-messagecentral-feature.svg)
+![alt](https://github.com/thomkerle/Swiss-Asset-Pro/blob/main/wiki-images/mockup-quickagentbar-feature.svg)
+
+!
 
 ---
 
